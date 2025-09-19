@@ -1,0 +1,12 @@
+class Carro: #criar classe carro  
+  def exibir_modelo(self): # metodo 1: Modelo 
+    print(f'Modelo:{self.modelo}')  
+  def exibir_cor(self): # metodo 2: Cor 
+    print(f"cor:{self.cor}")
+
+c1 = Carro()
+c1.modelo = 'corola'
+c1.cor = 'prata'
+
+c1.exibir_modelo()
+c1.exibir_cor() 
